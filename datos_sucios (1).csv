@@ -1,0 +1,17 @@
+ID,Nombre,Fecha_Nacimiento,Ciudad,Salario,Edad,Email,Estado
+1,Juan García López,15/03/1985,BOGOTÁ,$5.500.000,34 años,juan.garcia@email.com,activo
+2,Juan García López,15/03/1985,BOGOTÁ,$5.500.000,34 años,juan.garcia@email.com,activo
+3,Juan Garcia Lopez,15/03/1985,Bogota,5500000,34,juan.garcia@email.com,ACTIVO
+4,María   Rodríguez,1990.08.22,medellín,"$3,800,000",28A,maria.rodriguez@email.com,Activo
+5,CARLOS MARTINEZ,19850615,CALI,$2.800.000,38,carlos.martinez@email.com,activo
+6,Ana López$,%Pérez&,March 15 1992,Barranquilla,4500000,30,ana.lopez@email.com,activo
+7,pedro   GOMEZ,08-25-1988,CARTAGENA,3200000,33,pedro.gomez@email.com,ACTIVO
+8,LUCIA   fernandez,22 enero 1995,Bucaramanga,$6.200.000,27,lucia.fernandez@email.com,activo
+9,Roberto#Silva@,14/02/1983,Manizales,"$4,100,000",39,roberto.silva@email.com,Activo
+10,Diana Morales*,19920530,PEREIRA,$3.500.000,30,diana.morales@email.com,activo
+11,MIGUEL Torres,April 10 1987,Ibagué,$4.800.000,35,miguel.torres@email.com,ACTIVO
+12,sofia   VARGAS,15-07-1993,SANTA MARTA,3900000,29,sofia.vargas@email.com,activo
+13,,15/06/1990,Cúcuta,$2.900.000,,campo.vacio@email.com,activo
+14,Jorge Castillo,,Villavicencio,,$2.100.000,jorge.castillo@email.com,
+15,Carmen Reyes,32/13/1988,Neiva,$3.300.000,34,carmen.reyes@email.com,activo
+16,Andrés   JIMÉNEZ,19891120,ARMENIA,$5.100.000,33A,andres.jimenez@email.com,Activo
